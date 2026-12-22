@@ -1,0 +1,8 @@
+BEST RANDOM FOREST
+{'numTrees': 150, 'maxDepth': 12, 'minInstancesPerNode': 5}
+Threshold: 0.5
+Validation F1: 0.8846153846153846
+Test PR-AUC: 0.8300338365022634
+Test Precision: 0.9298245614035088
+Test Recall: 0.7681159420289855
+Test F1: 0.8412698412698412

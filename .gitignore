@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# React / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Datasets and generated data
+*.csv
+*.parquet
+results/
+
+# Spark trained models
+/models/*/
+
+# Temporary files
+*.log
+*.crc
+.DS_Store
+Thumbs.db
+spark-warehouse/
+metastore_db/
+
+# Diagnostic scripts
+inspect_*.py
+verify_*.py
+check_columns.py
+compare_backend_scaler.py
+test_database.py
+test_python_worker.py
+verifier_db.py
+rebuild_scaler.py
+txt.txt
